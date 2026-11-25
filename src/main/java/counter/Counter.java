@@ -16,11 +16,26 @@ package counter;
  * 4. Add informative Javadoc comments to each method describing its purpose.
  */
 public interface Counter {
+    /**
 
-    // TODO [Step 1.1]: Declare int countWords(String sentence);
+     * @param sentence - the input string to analyse
+     * @return the total number of words in sentence
+     */
+    int countWords(String sentence);
 
-    // TODO [Step 1.2]: Declare int countLetters(String sentence);
+    /**
+     * * Counts the total number of letters in given sentence
+     * @param sentence the input string to analyse
+     * @return the total number of alphabetical letter count including spaces
+     */
 
-    // TODO [Step 1.3]: Declare int getLength(String sentence);
+    int countLetters(String sentence);
+
+    /**
+     * Returns the length of given sentence
+     * @param sentence the input string to analyse
+     * @return the integer representing the sentence length
+     */
+    int getLength(String sentence);
 
 }
