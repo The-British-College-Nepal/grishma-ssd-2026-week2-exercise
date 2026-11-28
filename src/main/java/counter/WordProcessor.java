@@ -2,7 +2,7 @@ package counter;
 
 /**
  * WordProcessor implementation of the {@link Counter} interface.
- * 
+
  * Complete this class in Step 2 and Step 3 on your feature branches.
  */
 public class WordProcessor implements Counter {
@@ -66,12 +66,7 @@ public class WordProcessor implements Counter {
         }
 
         // TODO [Step 2.2]: Loop through character indices and count Character.isLetter(ch)
-        // Hint:
-        // int letters = 0;
-        // for (int i = 0; i < sentence.length(); i++) {
-        //     if (Character.isLetter(sentence.charAt(i))) letters++;
-        // }
-        // return letters;
+
         int letters = 0;
         for (int i = 0; i < sentence.length(); i++) {
             char ch = sentence.charAt(i);
